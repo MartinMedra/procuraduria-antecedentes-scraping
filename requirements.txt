@@ -1,0 +1,11 @@
+# Dependencias para el proyecto de scraping
+
+# Manejo de variables de entorno
+python-dotenv==1.0.0
+
+# Web scraping
+selenium==4.27.1
+beautifulsoup4==4.12.3
+
+# Utilidades
+requests==2.32.3
